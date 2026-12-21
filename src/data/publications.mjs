@@ -6,6 +6,16 @@ const withDoiUrl = (publication) => ({
 export const publications = [
   withDoiUrl({
     year: 2026,
+    title: 'Zero-dimensional Cu-based coordination compound for enhanced Li-ion transport in quasi-solid-state electrolytes toward lithium metal batteries',
+    authors: ['Jingwei Liu', 'Chenxu Li', 'Yidong Huang', 'Xinyi Chen', 'Zelong Zhuang', 'Jinchao Cao', 'Lei Wang', 'Siyu Shi', 'Jiajia Li', 'Runhao Zhang*', 'Shuangyan Wu*'],
+    journal: 'Nanoscale',
+    volume: '',
+    issue: '',
+    pages: 'Advance Article',
+    doi: '10.1039/d6nr02328b',
+  }),
+  withDoiUrl({
+    year: 2026,
     title: 'Real-CIF-guided generative discovery of MOF/PVDF-HFP solid-state electrolytes under coupled electrochemical-mechanical constraints',
     authors: ['Zelong Zhuang', 'Chenxu Li', 'Jie Cui', 'Xiaojin Yang', 'Lei Wang', 'Siyu Shi', 'Jingwei Liu*', 'Xueming Yang*', 'Shuangyan Wu*'],
     journal: 'Nano Energy',
